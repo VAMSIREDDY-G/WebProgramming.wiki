@@ -15,3 +15,14 @@ Output of the code
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(6).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(7).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(8).png)
+
+**TASK2**
+
+**TASK3**
+**Grid is been Created using different concepts of HTML and CSS**
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(9).png)
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(10).png)
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(11).png)
+
+**The final output of the grid task**
+https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(12).png
