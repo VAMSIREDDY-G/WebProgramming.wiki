@@ -17,6 +17,13 @@ Output of the code
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(8).png)
 
 **TASK2**
+The HTML code for the task2 with notification icon, recent tabs and my image at the corner of the page.
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(15).png)
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(16).png)
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(17).png)
+
+output of task2 :
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(14).png)
 
 **TASK3**
 **Grid is been Created using different concepts of HTML and CSS**
