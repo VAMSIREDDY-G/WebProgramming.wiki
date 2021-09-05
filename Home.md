@@ -5,7 +5,7 @@ Welcome to the WebProgramming wiki!
 
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(2).png)
 
-The HTML code for the first task has been written using different tags such as <p>,<div>,<h1>,<h2>,<table> etc.
+The HTML code for the first task has been written using different tags such as p,div,h1,h2,table etc.
 
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(3).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP2/Pictures/Screenshot%20(4).png)
