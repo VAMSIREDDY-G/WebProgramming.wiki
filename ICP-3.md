@@ -1,14 +1,14 @@
 **Task 1:**
 Three files were created those are .html file ,.css file, .js file 
 
-In the html file I had created three buttons . In those buttons I placed three buttons . To specify the user inputs these buttons are used .
+In the html file I had created three buttons . In those buttons I placed three different icons . To specify the user inputs these buttons are used .
 .js file contains the random function to get the input of the computer in the game . 
 Another function is created in the js file to compare the computer and user inputs and give the result .
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(25).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(26).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(27).png)
 
-Here is my js code screeb shots:
+Here is my js code screen shots:
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(28).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(29).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(30).png)
