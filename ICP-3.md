@@ -27,3 +27,6 @@ Here are the screenshots of my code :
 **The final output of my responsive webpage -**
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(19).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP3/Images/Screenshot%20(20).png)
+
+
+
