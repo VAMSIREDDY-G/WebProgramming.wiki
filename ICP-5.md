@@ -40,6 +40,9 @@ The first div contains the i/p field to add tasks . These tasks are stored in a 
 In the second div it contains .Ngfor , using it we display all the tasks .
 
 ***
-OUTPUT 
+**OUTPUT** 
+
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP5/Documentation/timer_Output1.PNG)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP5/Documentation/todoOutput_3.PNG)
+***
+
