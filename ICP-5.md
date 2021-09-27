@@ -1,4 +1,4 @@
-# ICP5 : TO Do task
+# ICP5 : TO DO LIST Task
 
 Source Code link : https://github.com/UMKC-APL-WebMobileProgramming/ICP5-VAMSIREDDY-G
 Video link : https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=077cdf71-c573-4b51-9551-adb000dc5eb8
