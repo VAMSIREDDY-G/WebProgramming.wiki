@@ -1,5 +1,5 @@
 * Video Link - https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=661b0a4f-3eed-4a43-a3bf-adb700232c46
-* Source Code Link -  https://github.com/UMKC-APL-WebMobileProgramming/ICP6-VAMSIREDDY-G
+* Source Code Link -  https://github.com/UMKC-APL-WebMobileProgramming/ICP6-VAMSIREDDY-G/tree/main/ICP/src
 
 
 # USING API'S WITH ANGULAR
