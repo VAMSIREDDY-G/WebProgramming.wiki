@@ -28,7 +28,7 @@ Home Page
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP6/Screenshot%20(86).png)
 ![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP6/Screenshot%20(88).png)
 Search Results:
-![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP6/Screenshot%20(88).png) 
+![](https://github.com/VAMSIREDDY-G/WebProgramming/blob/main/ICP6/Screenshot%20(87).png)
 
 
 ***
